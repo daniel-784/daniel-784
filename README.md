@@ -3,7 +3,7 @@ Hi there, I'm Daniel!👋 I'm a third-year BSc Computer Networks & Cyber Securit
 Over the past three years, I have gained hands on experience in many areas:
 🌐 Networking: configuring Cisco routers and switches
 🖥️ Virtualisation: virtualised a full SME infrastructure on a 3-node Proxmox cluster
-☁️ Cloud: AWS Academy [COURSE NAME, e.g. Cloud Foundations]
+☁️ Cloud: AWS Academy
 💻 Programming: C++, HTML, PHP and SQL
 Just to name a few!
 
